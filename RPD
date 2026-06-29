@@ -1,0 +1,287 @@
+CertifyWise – Product Requirements Document (PRD)
+
+Product Name
+
+CertifyWise
+
+Tagline
+
+Stay compliant. Stay protected.
+
+⸻
+
+Product Vision
+
+CertifyWise is a UK-focused rental property compliance platform that helps landlords and estate agents track, manage, and renew property certifications from a single dashboard.
+
+The platform aims to eliminate missed compliance deadlines by combining certificate tracking, automated reminders, document storage, and AI-powered compliance assistance.
+
+⸻
+
+Target Users
+
+Primary User
+
+* Private landlords with 1–20 rental properties
+
+Secondary User (future phase)
+
+* Estate agents
+* Property management companies
+* HMO operators
+
+⸻
+
+Core Problem
+
+Landlords currently manage compliance through:
+
+* spreadsheets
+* emails
+* paper files
+* calendar reminders
+* memory
+
+This leads to:
+
+* missed renewals
+* legal risk
+* fines
+* tenant complaints
+* unnecessary administrative work
+
+⸻
+
+Core Value Proposition
+
+All rental compliance on one dashboard – tracked by us.
+
+⸻
+
+MVP Features
+
+1. User Accounts
+
+* Sign up
+* Log in
+* Password reset
+
+2. Property Management
+
+Users can:
+
+* Add a property
+* Edit property details
+* Delete a property
+* View all properties
+
+3. Compliance Tracking
+
+For each property, users can track:
+
+* EICR
+* Gas Safety Certificate (CP12)
+* EPC
+* PAT Testing
+* Emergency Lighting Testing
+* Fire Alarm Testing
+* Smoke Alarm Checks
+* Carbon Monoxide Alarm Checks
+* Boiler Service
+* Legionella Risk Assessment
+* Fire Risk Assessment (HMOs)
+
+Each compliance item stores:
+
+* issue date
+* expiry date
+* status
+* uploaded document
+
+4. Dashboard
+
+The dashboard displays:
+
+* Total properties
+* Compliant properties
+* Due soon
+* Overdue
+* Upcoming expiries
+
+5. Document Upload
+
+Users can upload:
+
+* PDF certificates
+* Images of certificates
+
+6. AI Certificate Extraction
+
+When a document is uploaded, AI extracts:
+
+* certificate type
+* issue date
+* expiry date
+* property reference (where possible)
+
+The system automatically updates the compliance record.
+
+7. Reminder Engine
+
+Email reminders are sent:
+
+* 60 days before expiry
+* 30 days before expiry
+* 7 days before expiry
+* On expiry
+
+8. Compliance Guidance
+
+For each certificate, CertifyWise provides:
+
+* what the certificate is
+* why it matters
+* what to do next
+* when to arrange renewal
+
+Example:
+
+Your Gas Safety Certificate expires in 30 days.
+We recommend booking a Gas Safe engineer now to avoid a compliance gap.
+
+⸻
+
+Compliance Status Rules
+
+Green
+
+Expiry date more than 60 days away.
+
+Amber
+
+Expiry date within 60 days.
+
+Red
+
+Expired or expiring within 7 days.
+
+⸻
+
+Database Entities
+
+Users
+
+* id
+* name
+* email
+* password_hash
+* created_at
+
+Properties
+
+* id
+* user_id
+* property_name
+* address
+* created_at
+
+Certificates
+
+* id
+* property_id
+* certificate_type
+* issue_date
+* expiry_date
+* status
+* document_url
+* created_at
+
+Reminder Logs
+
+* id
+* certificate_id
+* reminder_type
+* sent_at
+
+⸻
+
+Future Features (Not MVP)
+
+* Estate agent multi-user accounts
+* Tenant portal
+* Contractor booking
+* SMS reminders
+* Mobile app
+* Compliance scoring
+* AI compliance chatbot
+* Portfolio-level reporting
+* White-label estate agent dashboards
+
+⸻
+
+Success Metrics
+
+The MVP will be considered successful if:
+
+* 10 landlords actively use the platform
+* At least 5 landlords upload certificates
+* At least 3 landlords become paying subscribers
+* Users report reduced compliance administration time
+
+⸻
+
+Initial Pricing (Draft)
+
+Free
+
+* 1 property
+
+Landlord
+
+* £9.99/month
+* Up to 5 properties
+
+Landlord Plus
+
+* £19.99/month
+* Up to 20 properties
+
+Estate agent pricing will be added in a future phase.
+
+⸻
+
+Technical Stack
+
+Frontend
+
+* Next.js
+
+Backend
+
+* Supabase
+
+Database
+
+* PostgreSQL (via Supabase)
+
+File Storage
+
+* Supabase Storage
+
+AI
+
+* OpenAI API
+
+Email
+
+* Resend
+
+Hosting
+
+* Vercel
+
+⸻
+
+MVP Goal
+
+Launch a working version within 6–8 weeks and onboard the first 10 landlords.
